@@ -1,4 +1,4 @@
-#6'şar sayma
+#Birer sayma
 i = 1
 while i <= 2:
     print(i)
@@ -21,4 +21,3 @@ i = 15
 while i <= 20:
  toplam += i
  i += 15
-print(toplam)
