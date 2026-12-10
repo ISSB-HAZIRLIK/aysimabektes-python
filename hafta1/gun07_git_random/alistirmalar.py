@@ -17,5 +17,15 @@ for s in range(10):
                 tura += 1
                 print("Yazı:", yazi,"Tura:",tura)
                 #6 haneli doğrulama kodu
-                kod =random.randint(100,99)
+                kod =random.randint(100000,999999)
                 print("Doğrulama kodu:",kod)
+                #iki zar'ın ikisininde aynı gelene kadar atmaya devam ediyor.
+                for atıs in range(1,101):
+                    zar1=random.randint(1,6)
+                    zar2=random.randint(1,6)
+                    print(f"{atıs}.atış:{zar1}-{zar2}")
+                    if zar1 == zar2:
+                      print(f"çift geldi toplam{atıs}atış")
+                      break
+                else:
+                    print("100 atış da çift gelmedi.")
