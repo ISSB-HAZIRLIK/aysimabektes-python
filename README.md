@@ -1,11 +1,20 @@
-# aysimabektes-python
-## Hakkımda
-Program geliştirmedeki günlük çalıştırmalarım.
-## Yaptığım çalışmalar
-- Gün 1:Kurulum
-- Gün 3:Koşullar
-- Gün 4:While döngüsü
-- Gün 5:for ve range
-- Gün 6:Problem çözme kalıpları
-- Gün 7:Git komutları ve random modülü
-**Her gün yeni bilgiler öğrenmeyi ve program yazmayı seviyorum!**
+# Aysima Bekteş - Baykar staj Hazırlık Çalışmaları
+Merhaba ben Aysima.İstanbul Sağlık Ve Sosyal Bilimleri Üniversitesi Yapay Zeka Destekli Web Tasarımı Ve Kodlama bölümü öğrencisiyim ve Baykar staj programına hazırlanıyorum.Bu repoda python öğrenirken her gün yazdığım ders notlerını,alıştırmaları ve ödevleri toparlıyorum.
+## Hafta 1
+- **gun01_kurulum**:Kurulum
+
+- **gun02_tekrar**:Tekrar
+
+- **gun03_kosullar**:Koşullar
+
+- **gun04_while**:While döngüsü
+
+- **gun05_for**:for ve range
+
+- **gun06_problemler**:Problem çözme kalıpları
+
+- **gun07_git_random**:Git komutları ve random modülleri
+
+## Kodlar nasıl çalıştırılır
+
+   python dosya_adi.py
