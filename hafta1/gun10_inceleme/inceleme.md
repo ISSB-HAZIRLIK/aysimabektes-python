@@ -1,0 +1,1 @@
+Ben burada ne yapacağını tam anlayamadım???
