@@ -29,22 +29,22 @@ Merhaba ben Aysima. İstanbul Sağlık Ve Sosyal Bilimleri Üniversitesi Yapay Z
    - Sayı yerine harf girilince uyarı verilir ve hak düşmez
    - Oyun bitince "Tekrar oynamak istermisin (e/h)" sorusu soruluyor.
    # Oyunumun Örnek Çıktısı
-1-Kolay (1,50)
-2-Orta (1,100)
-3-Zor(1,1000)
-Zorluk dercesini seçin:1
-Tahmininizi giriniz:40
-Daha büyük bir sayı giriniz.
-Tahmininizi giriniz:45
-Daha büyük bir sayı giriniz.
-Tahmininizi giriniz:46
-Daha büyük bir sayı giriniz.
-Tahmininizi giriniz:47
-Daha büyük bir sayı giriniz.
-Tahmininizi giriniz:48
-Daha büyük bir sayı giriniz.
-Tahmininizi giriniz:49
-Tebrikler,6 denemede bildiniz!
-En iyi skor:6 deneme
-Tekrar oynamak istermisiniz?(e/h)h
-Görüşmek üzere.
+- 1-Kolay (1,50)
+- 2-Orta (1,100)
+- 3-Zor(1,1000)
+- Zorluk dercesini seçin:1
+- Tahmininizi giriniz:40
+- Daha büyük bir sayı giriniz.
+- Tahmininizi giriniz:45
+- Daha büyük bir sayı giriniz.
+- Tahmininizi giriniz:46
+- Daha büyük bir sayı giriniz.
+- Tahmininizi giriniz:47
+- Daha büyük bir sayı giriniz.
+- Tahmininizi giriniz:48
+- Daha büyük bir sayı giriniz.
+- Tahmininizi giriniz:49
+- Tebrikler,6 denemede bildiniz!
+- En iyi skor:6 deneme
+- Tekrar oynamak istermisiniz?(e/h)h
+- Görüşmek üzere.
