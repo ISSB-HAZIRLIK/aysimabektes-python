@@ -15,9 +15,10 @@ Merhaba ben Aysima. İstanbul Sağlık Ve Sosyal Bilimleri Üniversitesi Yapay Z
 
 - **gun07_git_random**:Git komutları ve random modülleri
 
-## Kodlar nasıl çalıştırılır
-
+## Kodlar Nasıl Çalıştırılır ?
+```
    python dosya_adi.py
+```
    ## Sayı Thmin Etme Oyunu
    Bilgisayarın rastgele tuttuğu sayıyı sınırlı haklar içerisinde tahmin etme oyunu 
    ## Nasıl Çalışır
